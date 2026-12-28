@@ -1,0 +1,14 @@
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/config.yaml
+!/losses.py
+!/train.py
+!/inference.py
+!/models/
+!/models/__init__.py
+!/models/mae.py
+!/models/classification.py
+!/models/multimodal.py
+!/models/report_generation.py
