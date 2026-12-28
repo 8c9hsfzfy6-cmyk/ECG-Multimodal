@@ -1,0 +1,6 @@
+mae: {base_mask: 0.50, small_mask: 0.75}
+model: {mim_ratio: 0.50, contrastive_temperature: 0.07}
+weights: {report: 1.0, contrast_it: 0.05, match_it: 0.10, contrast_ip: 0.05, match_ip: 0.10, parameter: 0.10, mim: 0.05}
+training: {gradient_clip: 5.0, encoder_lr: 0.00002, new_lr: 0.0002, weight_decay: 0.0001, micro_batch: 2, accumulation: 16}
+classification: {rho: 0.05, encoder_peak_lr: 0.00006, head_peak_lr: 0.001, weight_decay: 0.05}
+distillation: {temperature: 2.0, kd: 0.10, feature: 0.10, encoder_lr: 0.00006}
