@@ -1,1 +1,0 @@
-"""Multimodal ECG research models."""
